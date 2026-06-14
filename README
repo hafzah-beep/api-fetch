@@ -1,0 +1,204 @@
+# API Fetch Lab
+
+## Student Information
+
+**Name:** [Hafizatun Hasanah]
+
+
+---
+
+# Project Overview
+
+This laboratory exercise demonstrates how to retrieve data from a public API using JavaScript Fetch API and display the results dynamically on a web page.
+
+The application fetches user data from the JSONPlaceholder API and displays the information inside styled user cards. The project also implements event handling, DOM manipulation, asynchronous programming, error handling, and a loading indicator to improve the user experience.
+
+---
+
+# Learning Objectives
+
+After completing this laboratory exercise, students will be able to:
+
+* Create a basic web application structure using HTML, CSS, and JavaScript.
+* Use Fetch API to retrieve data from external sources.
+* Convert API responses into JSON format.
+* Dynamically create and display HTML elements using JavaScript.
+* Handle API errors properly.
+* Improve user experience using loading indicators.
+* Organize code into separate files for maintainability.
+
+---
+
+# Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+* Fetch API
+* JSONPlaceholder API
+
+---
+
+# Project Structure
+
+```text
+api-fetch-lab/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+---
+
+# Features
+
+### 1. Fetch User Data
+
+The application retrieves user information from a public API:
+
+```text
+https://jsonplaceholder.typicode.com/users
+```
+
+### 2. Dynamic Content Rendering
+
+User information is generated dynamically using JavaScript DOM methods.
+
+### 3. Responsive Interface
+
+The application uses a clean and responsive layout.
+
+### 4. Error Handling
+
+The application displays an error message if data retrieval fails.
+
+### 5. Loading Indicator
+
+A loading message is displayed while the API request is being processed.
+
+---
+
+# Implementation Steps
+
+## Step 1: Project Setup
+
+Created a project folder and prepared the required files:
+
+* index.html
+* style.css
+* script.js
+
+## Step 2: HTML Structure
+
+Implemented:
+
+* HTML5 boilerplate
+* Fetch button
+* Data display container
+* External CSS and JavaScript links
+
+## Step 3: CSS Styling
+
+Implemented:
+
+* Centered layout
+* Styled button
+* Hover effects
+* User card design
+* Responsive spacing
+
+## Step 4: API Integration
+
+Implemented:
+
+* Event listener
+* Fetch API request
+* JSON conversion using response.json()
+
+## Step 5: Dynamic Data Display
+
+Implemented:
+
+* DOM element creation
+* User card generation
+* Error handling
+* Loading message
+
+## Step 6: Testing and Validation
+
+Verified:
+
+* Successful API requests
+* Correct user data display
+* Proper error handling
+* Responsive interface behavior
+
+---
+
+# Application Workflow
+
+1. User opens the application.
+2. User clicks the **Load Users** button.
+3. Application displays a loading message.
+4. Fetch API sends a request to JSONPlaceholder.
+5. API returns user data.
+6. JavaScript converts the response into JSON.
+7. User information is displayed dynamically.
+8. If an error occurs, an error message is shown.
+
+---
+
+# Sample Output
+
+```text
+Fetch API Demo
+
+[ Load Users ]
+
+John Doe
+Email: john@example.com
+Phone: 123-456-789
+Website: johndoe.com
+Company: Example Company
+```
+
+Multiple user cards will be displayed based on the API response.
+
+---
+
+# Validation Checklist
+
+| Requirement                  | Status    |
+| ---------------------------- | --------- |
+| Project Folder Created       | Completed |
+| HTML Structure Created       | Completed |
+| CSS Styling Applied          | Completed |
+| Event Listener Added         | Completed |
+| Fetch API Implemented        | Completed |
+| JSON Conversion Implemented  | Completed |
+| Dynamic DOM Rendering        | Completed |
+| Error Handling Added         | Completed |
+| Loading Indicator Added      | Completed |
+| Functional Testing Completed | Completed |
+
+---
+
+# Challenges Encountered
+
+Several challenges were encountered during development:
+
+1. Understanding asynchronous operations using Fetch API.
+2. Handling API response errors correctly.
+3. Dynamically generating HTML elements using JavaScript.
+4. Maintaining clean code organization across multiple files.
+
+These challenges were resolved through testing, debugging, and reviewing JavaScript documentation.
+
+---
+
+# Conclusion
+
+This laboratory exercise successfully demonstrated how to retrieve and display data from an external API using JavaScript Fetch API. The project improved understanding of asynchronous programming, DOM manipulation, event handling, error management, and user interface development. These concepts are essential for modern web application development and serve as a foundation for more advanced front-end projects.
+
